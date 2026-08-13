@@ -161,6 +161,12 @@
 .add-label { font-size: 0.9rem; color: var(--muted); }
 
 /* ── Education Card ── */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
 .edu-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -171,6 +177,7 @@
   gap: 2rem;
   align-items: start;
 }
+.edu-card-single { grid-template-columns: 1fr; }
 .edu-card h3 { font-size: 1.25rem; margin-bottom: 0.3rem; }
 .edu-card .degree { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; font-weight: 500; }
 .courses { display: flex; flex-wrap: wrap; gap: 0.5rem; }
