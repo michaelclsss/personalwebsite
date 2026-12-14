@@ -16,7 +16,7 @@
 #hero::before {
   content: '';
   position: absolute; inset: 0;
-  background: rgba(255, 255, 255, 0.6);
+  background: linear-gradient(90deg, #080e18ed, #080e18ad 65%, #080e1855), linear-gradient(transparent 60%, var(--bg));
   z-index: 0;
 }
 .hero-grid-bg { z-index: 1; }
@@ -54,10 +54,10 @@
 }
 
 .hero-sub {
-  white-space: nowrap;
+  text-wrap: balance;
   font-size: 1.15rem;
-  color: var(--muted);
-  max-width: 520px;
+  max-width: 100%;
+  color: #e0e8f4;
   margin-bottom: 2.5rem;
   line-height: 1.75;
 }
@@ -65,20 +65,10 @@
 .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
 
 /* ── About ── */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: start;
-}
+#about .section-title { margin-bottom: 1rem; }
+.about-text { max-width: 78ch; }
 .about-text p { color: var(--muted); line-height: 1.85; margin-bottom: 1rem; }
 .about-text p strong { color: var(--text); }
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
 
 /* ── Experience / Timeline ── */
 .timeline { display: flex; flex-direction: column; }
@@ -171,8 +161,7 @@ footer {
 @media (max-width: 768px) {
   #hero { padding: 7rem 1.5rem 3rem; }
   section { padding: 4rem 1.5rem; }
-  .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .skills-grid { grid-template-columns: 1fr; }
+  .edu-card { padding: 1.5rem; }
   .timeline-item { grid-template-columns: 1fr; gap: 0.4rem; }
   .edu-card { grid-template-columns: 1fr; }
   .edu-year { text-align: left; }
@@ -181,6 +170,7 @@ footer {
 
 /* ── Cursor blink ── */
 .cursor {
+  color: var(--accent);
   display: inline-block;
   font-weight: 300;
   animation: blink 0.7s step-end infinite;
